@@ -3,6 +3,7 @@
 # and obtained from the dandiarchive.
 '@context': 
   https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
+about: []
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -13,6 +14,8 @@ assetsSummary:
   - name: microscopy approach; cell population imaging
     schemaKey: ApproachType
   - name: behavioral approach
+    schemaKey: ApproachType
+  - name: optogenetic approach
     schemaKey: ApproachType
   dataStandard:
   - identifier: RRID:SCR_015242
@@ -27,10 +30,10 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 22519831315
-  numberOfFiles: 44
+  numberOfBytes: 24936957401
+  numberOfFiles: 111
   numberOfSamples: 1
-  numberOfSubjects: 9
+  numberOfSubjects: 15
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
@@ -45,6 +48,8 @@ assetsSummary:
   - ElectrodeGroup
   - ElectricalSeries
   - ImagingPlane
+  - OptogeneticStimulusSite
+  - OptogeneticSeries
 citation: Dudok, Barna (2026) Targeted cannabinoid receptor knockdown enhances the
   efficacy of GABAergic inhibition for closed-loop optogenetic seizure control (Version
   draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002101/draft
@@ -56,6 +61,18 @@ contributor:
   roleName:
   - dcite:ContactPerson
   schemaKey: Person
+- awardNumber: R00NS117795
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01NS146728
+  identifier: https://ror.org/01s5ya894
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2026-11-30T16:52:45.295688+00:00'
 description: "In vivo two-photon imaging data from mouse hippocampal CA1 for Malhotra
   et al. 2026, \"Targeted cannabinoid receptor deletion reveals an untapped inhibitory
@@ -74,6 +91,7 @@ description: "In vivo two-photon imaging data from mouse hippocampal CA1 for Mal
   from these files, are at https://github.com/bdudok/pub_2026_malhotra_Sncg-IHK and
   Zenodo: 10.5281/zenodo.24662756. Each figure result there lists its sessions in
   sessions.feather."
+ethicsApproval: []
 id: DANDI:002101/draft
 identifier: DANDI:002101
 license:
@@ -82,8 +100,10 @@ manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/002101/versions/draft/assets/
 name: Targeted cannabinoid receptor knockdown enhances the efficacy of GABAergic inhibition
   for closed-loop optogenetic seizure control
+relatedResource: []
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
 url: https://dandiarchive.org/dandiset/002101/draft
 version: draft
+wasGeneratedBy: []
