@@ -7,9 +7,44 @@ access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
-  numberOfBytes: 0
-  numberOfFiles: 0
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  - name: microscopy approach; cell population imaging
+    schemaKey: ApproachType
+  - name: behavioral approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: multi electrode extracellular electrophysiology recording technique
+    schemaKey: MeasurementTechniqueType
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 22519831315
+  numberOfFiles: 44
+  numberOfSamples: 1
+  numberOfSubjects: 9
   schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - OpticalChannel
+  - BehavioralTimeSeries
+  - RoiResponseSeries
+  - PlaneSegmentation
+  - ProcessingModule
+  - ElectrodeGroup
+  - ElectricalSeries
+  - ImagingPlane
 citation: Dudok, Barna (2026) Targeted cannabinoid receptor knockdown enhances the
   efficacy of GABAergic inhibition for closed-loop optogenetic seizure control (Version
   draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002101/draft
